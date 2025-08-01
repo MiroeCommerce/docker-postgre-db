@@ -1,0 +1,11 @@
+# Ignore the environment file containing secrets
+.env
+
+# Ignore Docker persistent data (if it were ever created here)
+postgres_data/
+pgadmin_data/
+
+# Ignore common OS and IDE files
+.DS_Store
+.idea/
+*.iml
